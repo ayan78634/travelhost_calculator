@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Umrah Package Calculator – Travel Host</title>
+<meta name="claude:search" content="Umrah package price calculator for the travel agency Travel Host. Choose arrival date, number of travellers, room type, Makkah and Madina hotels and nights to get an instant total quote in Pakistani rupees, with prices that change by travel dates. Clean green and gold look; similar to a hotel booking estimator.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{--bg:#f4f1e8;--card:#fff;--ink:#1d2433;--mut:#6b7280;--acc:#1f5e4b;--gold:#b98a3c;--line:#e3dccb;--inp:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171f;--card:#1b222d;--ink:#eef0f3;--mut:#9aa3b2;--acc:#4fb08f;--gold:#d4a752;--line:#2b3442;--inp:#232c39}}
+:root[data-theme="dark"]{--bg:#12171f;--card:#1b222d;--ink:#eef0f3;--mut:#9aa3b2;--acc:#4fb08f;--gold:#d4a752;--line:#2b3442;--inp:#232c39}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:560px;margin:0 auto;padding:16px}
+.brand{background:#fff;border-radius:16px;padding:16px 12px 14px;text-align:center;border:1px solid var(--line);font-family:"Almendra",Georgia,"Times New Roman",serif;color:#2d3140}
+.brand svg{height:96px;width:auto;display:block;margin:0 auto 4px}
+.brand .nm{font-size:2.5rem;font-weight:700;line-height:1.1;letter-spacing:.01em}
+.brand .sl{font-size:1.05rem;font-style:italic;margin-top:4px;color:#3b3f4c}
+h1{font-size:1.35rem;text-align:center;margin:20px 0 4px;color:var(--acc)}
+.sub{text-align:center;color:var(--mut);font-size:.92rem;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.card h2{font-size:1rem;margin:0 0 12px;color:var(--gold);letter-spacing:.02em}
+label{display:block;font-size:.85rem;color:var(--mut);margin:12px 0 5px}
+label:first-of-type{margin-top:0}
+select,input{width:100%;padding:11px 12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--inp);color:var(--ink);font-family:inherit}
+.row{display:grid;grid-template-columns:1fr 110px;gap:10px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.chips.c2{grid-template-columns:1fr 1fr}
+.chips button{padding:10px 4px;border:1px solid var(--line);border-radius:10px;background:var(--inp);color:var(--ink);font-size:.9rem;cursor:pointer}
+.chips button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.add{width:100%;padding:12px;border:1px dashed var(--acc);border-radius:12px;background:none;color:var(--acc);font-size:1rem;cursor:pointer;margin-bottom:14px;font-family:inherit}
+.rm{float:right;background:none;border:0;color:var(--mut);font-size:.8rem;cursor:pointer;font-family:inherit}
+.hint{font-size:.8rem;color:var(--mut);margin:6px 0 0}
+.res{text-align:center;background:var(--acc);color:#fff;border-radius:16px;padding:22px 16px}
+.res .l{font-size:.85rem;opacity:.85}
+.res .t{font-size:2rem;font-weight:700;margin:4px 0}
+.res .p{font-size:.95rem;opacity:.95}
+.res .m{font-size:1.05rem;padding:6px 0}
+.note{font-size:.78rem;color:var(--mut);text-align:center;margin:12px 6px 0}
+</style></head><body><div class="wrap">
+<div class="brand">
+<svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Travel Host logo">
+<defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b567"/><stop offset="1" stop-color="#a97b32"/></linearGradient>
+<clipPath id="cp"><ellipse cx="100" cy="138" rx="52" ry="62"/></clipPath></defs>
+<path d="M49 179A62 72 0 0 1 131 76C70 30 0 100 49 179Z" fill="url(#gd)"/>
+<path d="M154 102A62 72 0 0 1 136 197C175 175 190 130 154 102Z" fill="url(#gd)"/>
+<g fill="none" stroke="#4b4260" stroke-width="5" stroke-linecap="round">
+<ellipse cx="100" cy="138" rx="52" ry="62"/>
+<g clip-path="url(#cp)" stroke-width="4.5"><ellipse cx="100" cy="138" rx="27" ry="62"/><line x1="100" y1="76" x2="100" y2="200"/><line x1="48" y1="112" x2="152" y2="112"/><line x1="48" y1="140" x2="152" y2="140"/><line x1="48" y1="168" x2="152" y2="168"/></g></g>
+<g transform="translate(150 44) rotate(-18)" fill="url(#gd)"><path d="M-38 0C-38-4-30-5-20-5L28-5C40-5 48-2 50 0C48 2 40 5 28 5L-20 5C-30 5-38 4-38 0Z"/><path d="M-2-5L-22-36L-13-36L20-5Z"/><path d="M-2 5L-22 36L-13 36L20 5Z"/><path d="M-30-5L-42-17L-35-17L-22-5Z"/><path d="M-30 5L-42 17L-35 17L-22 5Z"/></g>
+</svg>
+<div class="nm">Travel Host</div><div class="sl">Get The Truth Then Go</div></div>
+<h1>Umrah Package Calculator</h1>
+<p class="sub">Get your quote in a few taps</p>
+
+<div class="card"><h2>YOUR GROUP</h2>
+<label for="pax">Number of travellers</label>
+<input id="pax" type="number" min="1" max="50" value="2" inputmode="numeric">
+<label>Room sharing</label>
+<div class="chips" id="chips"></div></div>
+
+<div class="card"><h2>YOUR DATES</h2>
+<label for="arr">Arrival date in Saudi Arabia</label>
+<input id="arr" type="date" min="2026-12-20" max="2027-04-06">
+<p class="hint">Rates are available for stays from 20 Dec 2026 to 6 Apr 2027.</p></div>
+
+<div id="stays"></div>
+<button type="button" class="add" id="add">+ Add another stay</button>
+
+<div class="res" id="res"></div>
+<p class="note">This is an estimated quote and is subject to availability at the time of booking. Please contact us to confirm your package.</p>
+</div>
+<script>
+var SAR_TO_PKR=75,VISA=550,AGENCY=15000;
+var TYPES=[["share","Sharing"],["quad","Quad"],["triple","Triple"],["double","Double"]];
+var CAP={share:5,quad:4,triple:3,double:2},TI={share:0,quad:1,triple:2,double:3};
+function D(s){var p=s.split("-");return Date.UTC(+p[0],p[1]-1,+p[2])/864e5}
+var PD=[["2026-12-20","2027-02-05"],["2027-02-06","2027-02-26"],["2027-02-27","2027-03-10"],["2027-03-11","2027-04-06"]].map(function(p){return[D(p[0]),D(p[1])]});
+function per(d){for(var i=0;i<4;i++)if(d>=PD[i][0]&&d<=PD[i][1])return i;return -1}
+/* hotel = [name, period1, period2, period3, period4]; array = per person [share,quad,triple,double] (0 = not offered); number = per room; null = price on request */
+var N=null,WI=[[35,44,59,88],[52,65,87,130],[57,72,95,143],[33,42,55,83]],NU=[[40,50,67,100],[55,69,92,138],[60,75,100,150],[39,49,65,98]];
+var MAKKAH=[
+["Qasr Al Sharq Tower (Hiba Hijrah-6)",[14,18,24,35],[30,38,50,75],[50,63,84,125],[6,8,10,15]],
+["Qila Ajiyad",[20,25,34,50],[40,50,67,100],[70,88,117,175],[19,24,32,48]],
+["Diyar Mather",[22,28,37,55],[45,57,75,113],[75,94,125,188],[20,25,34,50]],
+["Fundaq Bilal",90,200,325,110],
+["Shaza Wasam 3-4 / Wahdat Al Khair",[30,38,50,75],[60,75,100,150],[85,107,142,213],[26,33,44,65]],
+["Shaza Al Wasam-2",[32,40,54,80],[70,88,117,175],[95,119,159,238],[30,38,50,75]],
+["Swaed Al Khaima (Fawad Nassa)",[55,69,92,138],[80,100,134,200],[130,163,217,325],[45,57,75,113]],
+["Badar Al Masa",[65,82,109,163],[100,125,167,250],[160,200,267,400],[57,72,95,143]],
+["Akabir Hijrah / Areej Wafa / Mather Elite",[0,100,134,200],[0,150,200,300],[0,250,334,500],[0,82,109,163]],
+["Al Kiswah Tower",130,N,N,120],
+["Voco",N,N,N,N],["Novotel Thakher",N,N,N,N],["M Hotel Makkah by Millennium",N,N,N,N],["M Millenium Dana",N,N,N,N],["Four Points by Sheraton",N,N,N,N]];
+var MADINA=[
+["Waqar Salmiya / Jood Marjan",[30,38,50,75],[43,54,72,108],[45,57,75,113],[28,35,47,70]],
+["Waqar Rotana",[32,40,54,80],[45,57,75,113],[50,63,84,125],[30,38,50,75]],
+["Marina Zahbi",[35,44,59,88],[50,63,84,125],[53,67,89,133],[33,42,55,83]],
+["Waqar International"].concat(WI),
+["Ajiyal-2"].concat(WI),
+["Nuzul Waqar"].concat(NU),
+["Nida Taiba"].concat(NU),
+["Shams Madinah",[42,53,70,105],[57,72,95,143],[65,82,109,163],[42,53,70,105]],
+["Ajiyal Taiba",[45,57,75,113],[57,72,95,143],[65,82,109,163],[42,53,70,105]],
+["Rose Platinum",[50,63,84,125],[60,75,100,150],[70,88,117,175],[44,55,74,110]],
+["Rua Al Khair / Burj Muktara",[75,94,125,188],[65,82,109,163],[75,94,125,188],[55,69,92,138]],
+["Rua Luxury / Any Hotel in Markazia",[116,145,194,290],[100,125,167,250],[110,138,184,275],[70,88,117,175]]];
+var type="quad",stays=[{c:"mk",h:-1,n:5},{c:"md",h:-1,n:5}];
+var $=function(i){return document.getElementById(i)};
+function L(c){return c=="mk"?MAKKAH:MADINA}
+function avail(h){for(var i=1;i<5;i++){var r=h[i];if(r!==null)return typeof r=="number"||r[TI[type]]>0}return true}
+function always(h){return h[1]===null&&h[2]===null&&h[3]===null&&h[4]===null}
+function fillSel(sel,list,cur){sel.innerHTML="";list.forEach(function(h,i){var o=document.createElement("option");o.value=i;o.textContent=h[0]+(always(h)?" (price on request)":"");o.disabled=!avail(h);sel.appendChild(o)});
+ var v=(list[cur]&&avail(list[cur]))?cur:list.findIndex(avail);sel.value=v;return v}
+function cost(h,pax,s,n){var t=0;for(var k=0;k<n;k++){var i=per(s+k);if(i<0)return -1;var r=h[1+i];if(r===null)return null;t+=typeof r=="number"?Math.ceil(pax/CAP[type])*r:pax*r[TI[type]]}return t}
+function fd(d){return new Date(d*864e5).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})}
+function fmt(n){return "PKR "+Math.round(n).toLocaleString("en-US")}
+function msg(t){$("res").innerHTML='<div class="m">'+t+'</div>'}
+function calc(){
+ var pax=Math.max(1,Math.min(50,parseInt($("pax").value)||1));
+ if(!$("arr").value){msg("Please choose your arrival date");return}
+ var d=D($("arr").value),tot=0,nights=0,bad=0,req=0;
+ stays.forEach(function(s){
+  s.el.textContent=s.n?fd(d)+" → "+fd(d+s.n):"";
+  if(s.n){var c=cost(L(s.c)[s.h],pax,d,s.n);if(c===-1)bad=1;else if(c===null)req=1;else tot+=c;nights+=s.n}
+  d+=s.n});
+ if(!nights){msg("Add at least one night to see your quote");return}
+ if(bad){msg("Some of your dates are outside our current rates (20 Dec 2026 – 6 Apr 2027).<br>Please adjust your dates or contact us.");return}
+ if(req){msg("A hotel you selected is quoted on request for these dates.<br>Please contact us for the price.");return}
+ var total=(VISA*pax+tot)*SAR_TO_PKR+AGENCY*pax;
+ $("res").innerHTML='<div class="l">Estimated total for '+pax+(pax>1?' travellers':' traveller')+'</div><div class="t">'+fmt(total)+'</div><div class="p">About '+fmt(total/pax)+' per person</div>';
+}
+function render(){var box=$("stays");box.innerHTML="";
+ stays.forEach(function(s,i){
+  var d=document.createElement("div");d.className="card";
+  d.innerHTML='<h2>STAY '+(i+1)+(stays.length>1?'<button type="button" class="rm">Remove</button>':'')+'</h2><div class="chips c2"><button type="button">Makkah</button><button type="button">Madina</button></div><label>Hotel and number of nights</label><div class="row"><select></select><input type="number" min="0" max="60" inputmode="numeric" aria-label="Nights"></div><p class="hint"></p>';
+  var bs=d.querySelectorAll(".chips button"),sel=d.querySelector("select"),inp=d.querySelector("input"),rm=d.querySelector(".rm");
+  bs[0].className=s.c=="mk"?"on":"";bs[1].className=s.c=="md"?"on":"";
+  s.h=fillSel(sel,L(s.c),s.h);inp.value=s.n;s.el=d.querySelector(".hint");
+  bs[0].onclick=function(){if(s.c!="mk"){s.c="mk";s.h=-1;render()}};
+  bs[1].onclick=function(){if(s.c!="md"){s.c="md";s.h=-1;render()}};
+  sel.onchange=function(){s.h=+sel.value;calc()};
+  inp.oninput=function(){s.n=Math.max(0,parseInt(inp.value)||0);calc()};
+  if(rm)rm.onclick=function(){stays.splice(i,1);render()};
+  box.appendChild(d)});
+ $("add").style.display=stays.length>=8?"none":"block";
+ calc()}
+function drawType(){var el=$("chips");el.innerHTML="";TYPES.forEach(function(t){var b=document.createElement("button");b.type="button";b.textContent=t[1];b.className=t[0]===type?"on":"";b.onclick=function(){type=t[0];drawType();render()};el.appendChild(b)})}
+["pax","arr"].forEach(function(i){$(i).addEventListener("input",calc);$(i).addEventListener("change",calc)});
+$("add").onclick=function(){stays.push({c:stays[stays.length-1].c=="mk"?"md":"mk",h:-1,n:3});render()};
+var t0=Math.min(Math.max(Math.floor(Date.now()/864e5),PD[0][0]),PD[3][1]);
+$("arr").value=new Date(t0*864e5).toISOString().slice(0,10);
+drawType();render();
+</script></body></html>
